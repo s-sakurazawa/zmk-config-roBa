@@ -42,6 +42,11 @@
             bindings = <&mkp MB2>;
             key-positions = <19 20>;
         };
+
+        globe {
+            bindings = <&kp GLOBE>;
+            key-positions = <18 19 20>;
+        };
     };
 
     macros {
