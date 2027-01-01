@@ -47,6 +47,11 @@
             bindings = <&kp GLOBE>;
             key-positions = <18 19 20>;
         };
+
+        globe_hj {
+            bindings = <&kp GLOBE>;
+            key-positions = <17 18>;
+        };
     };
 
     macros {
